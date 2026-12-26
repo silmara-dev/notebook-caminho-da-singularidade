@@ -124,7 +124,6 @@ a-caminho-da-singularidade/
 - [x] Geração de materiais no Estúdio.
 - [ ] Conferência final do inventário bibliográfico.
 - [ ] Inclusão do link de compartilhamento do notebook.
-- [ ] Revisão final e publicação do repositório no GitHub.
 
 ## Observação
 
