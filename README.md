@@ -30,6 +30,12 @@ O projeto foi desenvolvido no Gemini Notebook (antigo NotebookLM). O notebook re
 
 A proposta é utilizar o notebook como uma base de conhecimento consultável. As perguntas são feitas em linguagem natural; o sistema recupera informações das fontes selecionadas e apresenta referências numeradas associadas aos trechos utilizados. Ao abrir uma referência, é possível identificar a fonte correspondente.
 
+## Acesso ao notebook
+
+O projeto foi desenvolvido no Gemini Notebook. Acesse o notebook original pelo link abaixo:
+
+[A Caminho da Singularidade — Gemini Notebook](https://notebook.google.com/notebook/e8eff3d3-713e-4a56-880c-804af87720db)
+
 ## Organização da base de conhecimento
 
 As fontes foram reunidas em grupos temáticos:
